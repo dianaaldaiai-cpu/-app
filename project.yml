@@ -1,0 +1,22 @@
+name: PrayerApp
+options:
+  bundleIdPrefix: com.example
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  PrayerApp:
+    type: application
+    platform: iOS
+    sources: [PrayerApp]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.salyahalw
+        SWIFT_VERSION: "5.0"
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: "صلّ يا حلو"
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_NSLocationWhenInUseUsageDescription: "نحتاج موقعك عشان نحسب مواقيت الصلاة في مدينتك."
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: UIInterfaceOrientationPortrait
+        TARGETED_DEVICE_FAMILY: "1"
